@@ -1,0 +1,6 @@
+real-time-stream/
+│
+├── producer.py
+├── stream_server.py
+├── dashboard.html
+└── README.md
